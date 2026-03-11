@@ -1,1 +1,1 @@
-# Data-structure-20
+#include <stdio.h>Int graph[4][4] = {{0,1,1,0},{1,0,0,1},{1,0,0,1},{0,1,1,0}};Int visited[4]={0};Void bfs(int start){Int queue[10], front=0, rear=0;Queue[rear++]=start;Visited[start]=1;While(front<rear){Int v=queue[front++];Printf(“%d “,v);For(int i=0;i<4;i++){If(graph[v][i]==1 && !visited[i]){Queue[rear++]=I;Visited[i]=1;}}}}35Int main(){Printf(“BFS Traversal:\n”);Bfs(0);Return 0;}OUTPUT BFS Traversal:0 1 2 3
